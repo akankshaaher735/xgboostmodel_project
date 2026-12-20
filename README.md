@@ -5,7 +5,7 @@
 The application combines Machine Learning with a modern, responsive design to make insurance cost estimation simple and accessible.
 
 # Live Demo :-
-https://xgboostmodel-project.onrender.com/#top
+https://xgboostmodel-project-1.onrender.com/
 
 ## ✨ Features
 - **AI-Powered Prediction:** Uses a trained XGBoost Regressor to estimate annual medical insurance charges.
