@@ -4,8 +4,8 @@
 
 The application combines Machine Learning with a modern, responsive design to make insurance cost estimation simple and accessible.
 
-# Live Demo :-
-https://xgboostmodel-project-1.onrender.com/
+## Live Demo
+[Try MediCost AI](https://xgboostmodel-project-1.onrender.com/)
 
 ## ✨ Features
 - **AI-Powered Prediction:** Uses a trained XGBoost Regressor to estimate annual medical insurance charges.
@@ -40,6 +40,12 @@ https://xgboostmodel-project-1.onrender.com/
 | Region | Residential region |
 
 **Prediction Output:** Estimated annual medical insurance charges.
+
+## Evaluation and limitations
+
+The repository includes the trained regressor and its web deployment. The training dataset source, train/test split, and held-out MAE, RMSE and R² are not documented here, so no verified predictive-performance claim is made. These are useful next steps for reproducibility and model evaluation.
+
+This is an educational regression prototype; predictions are illustrative estimates, not an actual insurance quote or a medical recommendation.
 
 ## 🛠️ Technologies Used
 
