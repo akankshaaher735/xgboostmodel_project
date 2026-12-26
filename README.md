@@ -1,4 +1,4 @@
-# MediCost AI – Medical Insurance Charges Prediction
+#MediCost AI — Medical insurance cost estimation using XGBoost regression.
 
 **MediCost AI** is a Machine Learning web application that predicts estimated annual medical insurance charges using a trained **XGBoost Regression Model**. It takes six personal and lifestyle factors as input and generates an estimated insurance cost through an interactive web interface.
 
