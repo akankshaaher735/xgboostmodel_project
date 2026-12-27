@@ -4,6 +4,10 @@
 
 The application combines Machine Learning with a modern, responsive design to make insurance cost estimation simple and accessible.
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## Live Demo
 [Try MediCost AI](https://xgboostmodel-project-1.onrender.com/)
 
